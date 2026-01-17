@@ -1,0 +1,18 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Data (optional - uncomment if you don't want to track tournament data)
+# data/tournaments/*.db
+# data/tournaments/*.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
